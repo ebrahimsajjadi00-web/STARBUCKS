@@ -769,25 +769,239 @@ import Image from 'next/image'
 export default function Page() {
   return (
     <div>
-      <div className='flex gap-100 p-8'>
-        <div>
-        <h1 className='text-3xl'>Sell online courses,</h1>
-        <h1 className='text-3xl'>coaching sessions,</h1>
-        <h1 className='text-3xl' >webiners,workshops,</h1>
-        <h1 className='text-3xl'>ebooks,andanything you</h1>
-        <h1 className='text-3xl'>can think of on Podia</h1>
-        <br />
-        <p className='h-12 w-50'>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Libero ipsa hic quo consequatur cupiditate dolor!</p>
-        </div>
-       <div>
-          <Image src={"/ggg.jpg"} alt='ggg' height={300} width={300} className='h-100 w-200'/>
-        </div>
 
-      </div>
+  {/* First Section */}
+  <div className="flex flex-col lg:flex-row items-center justify-between gap-10 p-8">
+
+    <div>
+      <h1 className="text-4xl">Sell online courses,</h1>
+      <h1 className="text-4xl">coaching sessions,</h1>
+      <h1 className="text-4xl">webiners, workshops,</h1>
+      <h1 className="text-4xl">ebooks, and anything you</h1>
+
+      <br />
+
+      <p className="max-w-80">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+        Libero ipsa hic quo consequatur cupiditate dolor!
+      </p>
+
+      <br />
+
+      <button className="h-10 w-40 rounded-2xl bg-blue-700 text-white">
+        Create free Account
+      </button>
     </div>
-  )
-}
 
+    <div>
+      <Image
+        src="/ggg.jpg"
+        alt="ggg"
+        height={400}
+        width={400}
+        className="h-auto w-full max-w-[400px] border border-blue-500"
+      />
+    </div>
+
+  </div>
+
+  {/* Second Section */}
+  <div className="p-8">
+    <h1 className="text-center text-2xl text-black">
+      All you to do is make the product. Podia takes care of the
+    </h1>
+
+    <h1 className="text-center text-2xl text-black">
+      details for you
+    </h1>
+
+    <p className="mx-auto max-w-2xl text-center">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Maiores, consectetur. Ipsa, molestias?
+    </p>
+  </div>
+
+  {/* Cards Section */}
+  <div className="flex flex-wrap justify-center gap-10 p-8">
+
+    <div>
+      <div className="h-10 w-10 rounded-3xl bg-pink-300"></div>
+
+      <h1>Checkout and sales are handled for you</h1>
+
+      <h6 className="w-50 text-xs">
+        Lorem ipsum dolor sit amet consectetur,
+        adipisicing elit. Eligendi, non.
+        Ipsam non nostrum distinctio rem autem veritatis.
+      </h6>
+    </div>
+
+    <div>
+      <div className="h-10 w-10 rounded-3xl bg-pink-300"></div>
+
+      <h1>Checkout and sales are handled for you</h1>
+
+      <h6 className="w-50 text-xs">
+        Lorem ipsum dolor sit amet consectetur,
+        adipisicing elit. Eligendi, non.
+        Ipsam non nostrum distinctio rem autem veritatis.
+      </h6>
+    </div>
+
+    <div>
+      <div className="h-10 w-10 rounded-3xl bg-pink-300"></div>
+
+      <h1>Checkout and sales are handled for you</h1>
+
+      <h6 className="w-50 text-xs">
+        Lorem ipsum dolor sit amet consectetur,
+        adipisicing elit. Eligendi, non.
+        Ipsam non nostrum distinctio rem autem veritatis.
+      </h6>
+    </div>
+
+  </div>
+
+  {/* Products Section */}
+  <div className="text-center p-8">
+    <h1 className="text-xl">
+      What Kinds of Products can you sell with Podia?
+    </h1>
+
+    <p className="text-sm">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+      Iure non obcaecati.amet consectetur adipisicing
+    </p>
+
+    <p className="text-sm">
+      Lorem ipsum dolor sit amet consectetur.
+    </p>
+  </div>
+
+  {/* Courses Section */}
+  <div className="flex flex-col lg:flex-row items-center justify-between gap-10 p-8">
+
+    <div>
+      <h1 className='text-2xl'>Beautiful online courses you can build in</h1>
+      <h1 className='text-2xl'>moments</h1>
+
+      <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+        Necessitatibus id cupiditate.
+      </p>
+
+      <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+        Atque illum repudiandae.
+      </p>
+
+      <p>for you</p>
+
+      <button className="text-purple-950">
+        learn more about courses
+      </button>
+    </div>
+
+    <div>
+      <Image
+        src="/ggg.jpg"
+        alt="ghghg"
+        height={400}
+        width={400}
+        className="h-auto w-full max-w-[400px]"
+      />
+    </div>
+
+  </div>
+
+  {/* Review Section */}
+  <div className="p-8 text-center">
+
+    <div className="flex justify-center gap-1">
+      <h1>🤍</h1>
+      <h1>🤍</h1>
+      <h1>🤍</h1>
+      <h1>🤍</h1>
+      <h1>❤</h1>
+    </div>
+
+    <h1>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Nostrum dolor voluptatum quibusdam soluta omnis.
+    </h1>
+
+    <h1>made it super easy</h1>
+
+  </div>
+
+  {/* Downloads Section */}
+  <div className="flex flex-col lg:flex-row items-center justify-between gap-10 p-8">
+
+    <div>
+      <h1 className='text-2xl'>Ebooks templates, and any file type you can</h1>
+      <h1 className='text-2xl'>think of</h1>
+
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        Illum, ipsam autem? Sunt autem.
+      </p>
+
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+        Excepturi pariatur omnis ipsam.
+      </p>
+
+      <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+      </p>
+
+      <button className="text-purple-950">
+        learn more about download
+      </button>
+    </div>
+
+    <div>
+      <Image
+        src="/ggg.jpg"
+        alt="ebooks"
+        height={400}
+        width={400}
+        className="h-auto w-full max-w-[400px]"
+      />
+    </div>
+
+  </div>
+
+  {/* Last Review Section */}
+  <div className="p-8 text-center">
+
+    <div className="flex justify-center gap-1">
+      <h1>🤍</h1>
+      <h1>🤍</h1>
+      <h1>🤍</h1>
+      <h1>🤍</h1>
+      <h1>❤</h1>
+    </div>
+
+    <h1>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      Nostrum dolor voluptatum quibusdam soluta omnis.
+    </h1>
+
+    <h1>made it super easy</h1>
+
+  </div>
+
+
+  <div className='bg-purple-950 h-50 w-180 rounded-1xl ml-80 p-20 text-center text-white text-1x200 '>
+    <h1 className='text-2xl'>Get your free POdia account</h1>
+    <p className='text-xs'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam ab vel omnis vitae </p>
+    <br />
+    <button className='bg-purple-400 text-white h-8 w-30  rounded-2xl'>Sign up free</button>
+  </div>
+
+</div>
+  )}
 
 
 
