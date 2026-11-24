@@ -1,8 +1,10 @@
 import '@/app/globals.css'
-import Links from 'next/link';
 
 import type { ReactNode } from "react";
+import Footer from './components/Footer';
 import Header from './components/Header';
+import Headers from './components/Headers';
+
 
 export default function RootLayout({
   children,
@@ -12,8 +14,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <Header/>
+        <Headers/>
         {children}
+        
         
       </body>
     </html>
