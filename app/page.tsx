@@ -1,176 +1,168 @@
 
+"use client"
+import Image from 'next/image'
+
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <div className="relative w-fit px-5 sm:  ">
 
-  
-      <header className="bg-white w-full">
-        <div className="flex items-center justify-between px-8 py-5">
+      <Image
+        src="/woman.jpeg"
+        alt="woman"
+        height={800}
+        width={1220}
+        className="block "
+      />
 
-          <div className="flex items-center gap-10">
+      <div className="absolute top-10 left-10  text-white  sm:p-20 ">
 
-            <div className="w-12 h-12 rounded-full bg-[#00754A] flex items-center justify-center text-white text-3xl">
-              ★
-            </div>
+        <h1 className="text-4xl font-bold mb-4">
+          Cool Fashion
+        </h1>
 
-            <nav className="hidden md:flex gap-8 font-bold text-sm tracking-widest">
-              <a href="#">MENU</a>
-              <a href="#">REWARDS</a>
-              <a href="#">GIFT CARDS</a>
-            </nav>
+        <p className="text-lg">
+          Little fashion template comes with total Html
+        </p>
 
-          </div>
+        <p className="text-lg mb-6">
+          pages provide by tamplat website
+        </p>
 
-          <div className="flex items-center gap-4">
+        <button className="bg-black text-white px-6 py-3">
+          LEARN ABOUT US
+        </button>
 
-            <a href="#" className="hidden md:block text-sm">
-              Find a store
-            </a>
-
-            <button className="border border-black rounded-full px-5 py-2">
-              Sign in
-            </button>
-
-            <button className="bg-black text-white rounded-full px-5 py-2">
-              Join now
-            </button>
-
-          </div>
-        </div>
-
-
-        <div className="bg-[#173F35] text-white px-10 py-4 font-bold tracking-widest text-sm">
-          STARBUCKS® REWARDS
-        </div>
-      </header>
-
-    
-      <section className="bg-[#D4E9E3] min-h-[750px] flex items-center px-8 md:px-12">
-
-        <div className="max-w-xl">
-
-          <h1 className="text-4xl font-bold text-[#172D29] leading-tight">
-            FREE COFFEE
-            <br />
-            IS A TAP AWAY
-          </h1>
-
-          <p className="text-lg text-gray-700 mt-6">
-            Join now to start earning Rewards.
-          </p>
-
-          <button className="bg-[#00845A] text-white rounded-full px-6 py-2 mt-8 font-bold hover:bg-green-900 transition">
-            Join now
-          </button>
-
-          <p className="mt-5 text-gray-700">
-            Or <a href="#" className="underline">join in the app</a> for the best experience
-          </p>
-
-        </div>
-
-      </section>
-      <br />
-      <br />
-      <div className="text-center">
-        <h1 className="text-2xl">Getting Started is easy</h1>
-        <br />
-        <p>Earn Stars and get reward in few easy steps</p>
       </div>
-      <br />
-
-
-
-      <div className="flex gap-20 p-7">
-        <div className="text-center">
-          <div className="h-10 w-10 rounded-full border-2 border-green-700  flex-col ml-30 text-2xl p-1 text-center">1</div>
-          <br />
-          <h1 className="text-2">Create an Account </h1>
-          <p className="text-sm">To get started,jion now .You can also join in the</p>
-          <p>app to get access to the full range of Sturbks</p>
-          <p>Reward benefit.</p>
+      <div className='p-5'>
+        <h1 className='text-center text-3xl font-bold'>Get started with <span className='text-red-600'>Little</span>Fashion</h1>
+      </div>
+      <div className='sm:flex sm:gap-40 gap-8 p-16 grid'>
+        <div>
+          <h1 className='text-2xl font-bold text-red-500'>Inroduction</h1>
+          <h1 className='text-2xl font-bold text-gray-500'>How we work?</h1>
+          <h1 className='text-2xl font-bold text-gray-500'>Capabilites</h1>
         </div>
-
-
-        <div className="">
-          <div className="h-10 w-10 rounded-full border-2 border-green-700  flex-col ml-30 text-2xl p-1 text-center">2</div>
-          <br />
-          <h1 className="text-center">Create an Account </h1>
-          <p>To get started,jion now .You can also join in the</p>
-          <p>app to get access to the full range of Sturbks</p>
-          <p>Reward benefit.</p>
+        <div>
+          <Image src={"/b3.jpg"} alt='b3 'height={600} width={600}/>
         </div>
-
-
-        <div className="text-c items-center">
-          <div className="h-10 w-10 rounded-full border-2 border-green-700  flex-col ml-30 text-2xl p-1 text-center">3</div>
-          <br />
-          <h1 className="text-center">Create an Account </h1>
-          <p>To get started,jion now .You can also join in the</p>
-          <p>app to get access to the full range of Sturbks</p>
-          <p>Reward benefit.</p>
+        <div>
+          <h1 className='text-2xl font-bold '>Good Design</h1>
+          <h1 className='text-2xl font-bold'>Ideas for your fashion</h1>
+          <p className=''>LIttle fashion templates coms with sign in 
+             <br /> sign in pages products listing</p>
+          <p className='w-'>produccts details,about, FQAS,and cintact page .</p>
+          <p>sicce this Hempalte is based on </p>
+          <p>Bootstrap 5 css library, you can you need</p>
         </div>
       </div>
 
 
+      <div className='sm:flex sm:gap-2 sm:p-5 '>
+        <div>
+          <Image src={"/b3.jpg"} alt='b3' height={600} width={700}/>
+        </div>
+        <div className='bg-blue-300 sm:p-9 sm:w-200 p-5 '>
+          <h1 className='text-4xl font-bold'> <span className='text-red-600'>Retail</span> shop owners</h1>
+          <p className='text-2xl'>Cridits go to Unsplash and FreePik website for</p>
+          <p className='text-2xl'>imges  used in this little Fashion by Tooplate</p>
+          <br />
+          <p>Explore Products</p>
+        </div>
+      </div>
+      <div className="p-8">
 
+  <h1 className="text-3xl font-bold mb-8">
+    Featured Products
+  </h1>
+
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+  {/* Product 1 */}
+  <div>
+    <div className='bg-[url("/pot.jpeg")] bg-cover bg-center h-[350px] p-2 flex justify-between'>
+
+      <button className="bg-white h-8 px-4">
+        New Arrival
+      </button>
+
+      <h1 className="text-2xl">🤍</h1>
+    </div>
+
+    <div className="flex justify-between mt-4">
       <div>
-        <div className="bg-[#D4E9E3] text-center p-20">
-          <h1 className="text-2xl">Get your Favorits for free</h1>
-          <div className="flex justify-center h-20 p-10 gap-8">
-            <h1>25💎</h1>
-            <h1>50💎</h1>
-            <h1>150💎</h1>
-            <h1>200💎</h1>
-            <h1>400💎</h1>
-          </div>
-        </div>
-        <div className="bg-[#63a391] text-center h-60 p-10">
-          <h1 className="text-2xl">Customize your drink</h1>
-          <br />
-          <p>Make your drink just with an extra </p>
-          <p>espresso shot, dairy or dash of </p>
-          <p>your favorite syrips</p>
-        </div>
+        <h1 className="text-2xl font-bold">Tree Pot</h1>
+        <p className="text-gray-500">
+          Original package from house
+        </p>
       </div>
+      <h1>$25</h1>
+    </div>
+  </div>
 
-      <div className="text-center p-15">
-        <h1 className="text-2xl">Endles Extras</h1>
-        <h6>Earn Stars and get rewarded in a few easy </h6>
+  {/* Product 2 */}
+  <div>
+    <div className='bg-[url("/pot.jpeg")] bg-cover bg-center h-[350px] p-2 flex justify-between'>
+
+      <button className="bg-white h-8 px-4">
+        New Arrival
+      </button>
+
+      <h1 className="text-2xl">🤍</h1>
+    </div>
+
+    <div className="flex justify-between mt-4">
+      <div>
+        <h1 className="text-2xl font-bold">Tree Pot</h1>
+        <p className="text-gray-500">
+          Original package from house
+        </p>
       </div>
+      <h1>$25</h1>
+    </div>
+  </div>
 
+  {/* Product 3 */}
+  <div>
+    <div className='bg-[url("/pot.jpeg")] bg-cover bg-center h-[350px] p-2 flex justify-between'>
 
+      <button className="bg-white h-8 px-4">
+        New Arrival
+      </button>
 
-      <div className="flex justify-center p-20 gap-10">
-        <div>
-          <div className="h-13 w-13  border-2 border-green-900 rounded-full ml-30"></div>
-          <br />
-          <h1 className="text-2xl text-center">Fun freebies</h1>
-          <p>Not only can you earn free coffe,look foward</p>
-          <p>to a birthday treat coffee and tea refills</p>
-        </div>
+      <h1 className="text-2xl">🤍</h1>
+    </div>
 
-
-        <div>
-          <div className="h-13 w-13  border-2 border-green-900 rounded-full ml-30"></div>
-          <br />
-          <h1 className="text-2xl text-center">Fun freebies</h1>
-          <p>Not only can you earn free coffe,look foward</p>
-          <p>to a birthday treat coffee and tea refills</p>
-        </div>
-
-
-
-        <div>
-          <div className="h-13 w-13  border-2 border-green-900 rounded-full ml-30"></div>
-          <br />
-          <h1 className="text-2xl text-center">Fun freebies</h1>
-          <p>Not only can you earn free coffe,look foward</p>
-          <p>to a birthday treat coffee and tea refills</p>
-        </div>
+    <div className="flex justify-between mt-4">
+      <div>
+        <h1 className="text-2xl font-bold">Tree Pot</h1>
+        <p className="text-gray-500">
+          Original package from house
+        </p>
       </div>
+      <h1>$25</h1>
+    </div>
+  </div>
+</div>
+</div>
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<div className=''>
+<h1 className="cursor-pointer hover:text-red-500 hover:underline transition-all duration-300 text-center font-bold">
+  VIEW ALL PRODUCTS
+</h1>
+</div>
+<br />
+<br />
+<br />
+<br />
+<br />
 
 
-        </main>
-  );
+</div>
+)
 }
+

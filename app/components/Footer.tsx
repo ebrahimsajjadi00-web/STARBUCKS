@@ -1,68 +1,49 @@
 import React from 'react'
+import Image from 'next/image'
 
 export default function Footer() {
   return (
-    <div className='bg-amber-100  h-200'>
-        <div className='text-center p-4'>
-            <h1 className='text-2xl text-center '>Cash or card, you earn Stars </h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga</p>
-            <p>Lorem ipsum dolor sit a</p>
+    <div className='bg-black grid-cols-3 text-center text-white sm:flex sm:h-100 sm:gap-50 sm:p-10 h-120
+    p-5'>
+        <div>
+            <h1 className='text-2xl font-bold'>Little Fashion</h1>
+            <br />
+            <p className='text-lg'>Copyright @ 2026 Litte Fashion </p>
+            <p className='text-lg'>Designed by Tooplate</p>
         </div>
-        <br />
-        <br />
-        <br />
-        <div className='flex justify-center p-10 gap-55'>
-            <div>
-            <h1 className='font-bold'>1 per dollar</h1>
-            <p>Pays as you globals</p>
-            </div>
-            <div>
-                <h1 className='font-bold'>Scan and pay separatedly</h1>
-                <p>Use cash or cridet debit at the</p>
-                <p>register</p>
-            </div>
-            <div>
-                <h1 className='font-bold'>Save payment in app</h1>
-                <p className=''>Lorem ipsum dolor sit am</p>
-                <p>Lorem ipsum dolor sit amet consectetur</p>
-                <p>Lorem ipsum dolor sit amet consectetur a</p>
-            </div>
-            <div>
-                
-            </div>
-            
 
+
+
+        <div>
+            <h1 className='text-2xl font-bold'>Sitemp</h1>
+            <br />
+            <p className='text-lg'>Story</p>
+            <p className='text-lg'>Privacy Policy</p>
+            <p className='text-lg'>Conact</p>
         </div>
-        <div className='flex gap-55 h-55 border-1 p-10 p-10'>
-            <div>
-                <h1>2 per dollar</h1>
-                <p>Add funds in the app</p>
-            </div>
-            <div>
-                
-                <h1>Preded</h1>
-                <p>Lorem ipsum dolor sit amet consectetur ad</p>
-                <p>Lorem ipsum dolor sit amet consectetur</p>
-                <p>Lorem ipsum dolor sit amet consectetur</p>
-            </div>
-            <div>
-                <h1>Register</h1>
-                <p>Then use it to pay through the app</p>
-                <p>You an even consolidle balances </p>
-                <p>From multiple in one place</p>
-            </div>
+
+
+        <div className=''>
+            <p className='text-lg'>Products</p>
+            <p className='text-lg'>FAQS</p>
         </div>
-        <div className='flex gap-55 p-10'>
-            <div>
-                <h1>Up to 3 per dollar</h1>
-                <p>With Starbuks Reward </p>
-                <p>Vises Card</p>
-            </div>
-            <div>
-                <h1>Earn Stars even Faster</h1>
-                <p>Eearn Stars buks all pruches you</p>
-                <p>Makes with ours credit card in and</p>
-                <p>outside of Starrs bukses .Eaen 1 Starss</p>
+        
+
+        <div>
+            <h1 className='text-2xl font-bold'>Social</h1>
+            <br />
+
+            <div className='flex gap-2 justify-center'>
+                <div className='h-10 w-10 bg-white rounded-full p-2'>
+                    <Image src={"/facebook.png"} alt='facebook' height={15}  width={15} className=''/>
+                </div>
+                <div className='h-10 w-10 bg-white rounded-full p-3'>
+                    <Image src={"/youtube.png"} alt='you' height={50} width={50}/>
+                </div>
+                <div className='h-10 w-10 bg-white rounded-full p-3'>
+                    <Image src={"/twitter.png"} alt='twitter' height={20} width={20}/>
+                </div>
+        
             </div>
         </div>
     </div>
